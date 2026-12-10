@@ -67,6 +67,71 @@ body.resources-page{background:#f2ecdf}
 .under-house-links a:hover{background:#344f45}
 .resource-note{margin-top:24px;color:rgba(255,255,255,.6);font-size:.76rem}
 
+/* FEATURED LENDING RESOURCE */
+.lending-section{
+  padding:82px 0;
+  background:#203a31;
+  color:#fffdf8;
+  scroll-margin-top:85px;
+}
+.lending-section .eyebrow{color:#d6bd99}
+.lending-section h2,.lending-section h3{color:#fffdf8}
+.lending-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  gap:56px;
+  align-items:start;
+  margin-top:32px;
+}
+.lending-portrait{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:420px;
+  border:1px solid #d6bd99;
+}
+.lending-logo{
+  display:block;
+  width:150px;
+  max-width:100%;
+  height:auto;
+  margin:0 0 24px;
+}
+.lending-copy p{color:#e4e5dd;line-height:1.65}
+.lending-copy h3{font-size:clamp(2rem,4vw,3rem);margin-bottom:8px}
+.lending-copy .lending-experience{
+  font-family:Georgia,serif;
+  font-size:clamp(1.6rem,3vw,2.5rem);
+  color:#d6bd99;
+  margin:18px 0;
+}
+.lending-copy .lending-role{color:#d6bd99}
+.lending-take{
+  border-left:3px solid #b28d5d;
+  padding:16px 20px;
+  background:rgba(255,255,255,.06);
+  margin:24px 0;
+}
+.lending-take strong{color:#d6bd99;font-size:.7rem;letter-spacing:.12em}
+.lending-take p{margin:8px 0 0;font-family:Georgia,serif;font-style:italic}
+.lending-contact{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.lending-contact a{
+  display:inline-block;
+  padding:12px 16px;
+  border:1px solid #d6bd99;
+  color:#fffdf8;
+  font-size:.75rem;
+  font-weight:700;
+  text-decoration:none;
+}
+.lending-contact a:hover,.lending-contact a:focus-visible{
+  background:#d6bd99;
+  color:#203a31;
+}
+.lending-copy .lending-details{font-size:.88rem;overflow-wrap:anywhere}
+.lending-details a{color:#d6bd99}
+.lending-copy .lending-disclosure{font-size:.76rem;color:#d4d9d3}
+
 /* VENDOR DIRECTORY */
 .vendors-section{padding:82px 0;background:#faf7f0}
 .vendors-intro{max-width:680px;margin-bottom:42px}
@@ -96,6 +161,8 @@ body.resources-page{background:#f2ecdf}
 @media(max-width:850px){
   .resource-category-heading,.under-house-inner{grid-template-columns:1fr;gap:20px}
   .vendor-grid{grid-template-columns:repeat(2,1fr)}
+  .lending-grid{grid-template-columns:1fr;gap:28px}
+  .lending-portrait{max-width:340px}
 }
 @media(max-width:700px){
   .resources-hero{padding:125px 0 65px}
@@ -106,6 +173,7 @@ body.resources-page{background:#f2ecdf}
   .under-house{padding:62px 0}
   .vendor-grid{grid-template-columns:1fr}
   .resource-jump-inner{gap:9px 16px}
+  .lending-section{padding:62px 0}
 }
 </style>
 </head>
@@ -151,6 +219,7 @@ body.resources-page{background:#f2ecdf}
     <a href="#property">Property Research</a>
     <a href="#history">History &amp; Archives</a>
     <a href="#underground">What's Under My House?</a>
+    <a href="#financing">Home Financing</a>
     <a href="#vendors">Vendor List</a>
   </div>
 </nav>
@@ -426,6 +495,80 @@ body.resources-page{background:#f2ecdf}
       <p class="resource-note">Historical mine and geology datasets vary in age, completeness and accuracy. Use them as research tools, not as engineering or safety determinations.</p>
     </div>
 
+  </div>
+</section>
+
+<!-- FEATURED LENDING RESOURCE -->
+<section id="financing" class="lending-section">
+  <div class="section-inner">
+
+    <p class="eyebrow">HOME FINANCING · BJ'S RECOMMENDATION</p>
+    <h2>Good lending starts with good people.</h2>
+
+    <div class="lending-grid">
+
+      <div>
+        <img
+          class="lending-portrait"
+          src="images/shannon-scott.jpg"
+          alt="Shannon Scott, Senior Loan Officer at Valor Home Loans"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+
+      <div class="lending-copy">
+
+        <img
+          class="lending-logo"
+          src="images/valor-logo.png"
+          alt="Valor Home Loans"
+          loading="lazy"
+        >
+
+        <h3>Shannon Scott</h3>
+
+        <p class="lending-role">
+          Senior Loan Officer | Valor Home Loans
+        </p>
+
+        <p class="lending-experience">
+          40 years of experience.
+        </p>
+
+        <p>Shannon brings four decades of mortgage industry experience to the table. Her approach is personal, educational and focused on helping people understand their financing options.</p>
+
+        <p>Whether you're buying your first home or your fifth, Shannon can help you navigate the mortgage process with confidence.</p>
+
+        <div class="lending-take">
+          <strong>BJ'S TAKE</strong>
+          <p>Full disclosure: Shannon is my aunt. But family or not, 40 years in the mortgage business speaks for itself. If you've got questions about financing a home, she's a great person to have in your corner.</p>
+        </div>
+
+        <div class="lending-contact">
+          <a href="tel:+17192316114">Call Shannon</a>
+          <a href="mailto:Shannon.Scott@ValorHL.com">Email Shannon</a>
+          <a href="https://www.valorhl.com/shannon-scott" target="_blank" rel="noopener noreferrer">Meet Shannon ↗</a>
+        </div>
+
+        <p class="lending-details">
+          <a href="tel:+17192316114">719-231-6114</a>
+          <br>
+          <a href="mailto:Shannon.Scott@ValorHL.com">Shannon.Scott@ValorHL.com</a>
+        </p>
+
+        <p class="lending-disclosure">
+          Shannon Scott · NMLS #777170
+          <br>
+          Boxcar Mortgage, LLC DBA Valor Home Loans · NMLS #1969375
+        </p>
+
+        <p class="lending-disclosure">
+          You are always free to choose your own mortgage lender.
+        </p>
+
+      </div>
+    </div>
   </div>
 </section>
 
